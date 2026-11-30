@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01.Intro/01.Intro.csproj" />
+  <Project Path="02.ValueAndReferenceTypes/02.ValueAndReferenceTypes.csproj" />
+  <Project Path="03.SwitchExpression/03.SwitchExpression.csproj" />
+  <Project Path="04.DataTypes/04.DataTypes.csproj" />
+  <Project Path="HomeWork01/HomeWork01.csproj" />
+</Solution>
