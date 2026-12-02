@@ -4,4 +4,5 @@
   <Project Path="03.SwitchExpression/03.SwitchExpression.csproj" />
   <Project Path="04.DataTypes/04.DataTypes.csproj" />
   <Project Path="HomeWork01/HomeWork01.csproj" />
+  <Project Path="HW01Solution/HW01Solution.csproj" Id="ab1eb619-da93-43ec-87d0-a50bd0d2777e" />
 </Solution>
